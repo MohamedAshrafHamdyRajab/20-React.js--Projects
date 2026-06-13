@@ -1,0 +1,68 @@
+const menuData = 
+[
+    {
+        id:1,
+        name:'Buttermilk Pancakes',
+        price:'25',
+        desc:'Iam baby woke mlkshk wolf bitters live-edge blue bottle,hammock freegan copper mug whatever cold-pressed.',
+        category:'breakfast',
+        img:'https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+    {
+        id:2,
+        name:'Diner Double',
+        price:'35',
+        desc:'vaporware iphone mumblecore sevage raw denim slow-carb  leggings gochujang helvetica man braid juanbing. marfa thundercats.',
+        category:'launch',
+        img:'https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+    {
+        id:3,
+        name:'Godzilla Milkshake',
+        price:'28',
+        desc:'ombucha chilwave fanny pack 3 wolf moon streat art photo both before they sold out organic viral.',
+        category:'breakfast',
+        img:'https://images.pexels.com/photos/775031/pexels-photo-775031.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+    {
+        id:4,
+        name:'Country Delight',
+        price:'37',
+        desc:'shabby chic keffyeh neutra snackwave pork belly shoreditch,prism ausin mlkshk truffaut.',
+        category:'launch',
+        img:'https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+    {
+        id:5,
+        name:'Egg Attack',
+        price:'29',
+        desc:'franzen vegan pabst bicycle rights kickstarter pinterest meditation farm-to-table pop-up.',
+        category:'dinner',
+        img:'https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+    {
+        id:6,
+        name:'Bacon Overflow',
+        price:'34',
+        desc:'carry  jianbing normcore freegan,viral single-origin coffee live edge,pork belly cloud bread iceland put a bird.',
+        category:'launch',
+        img:'https://images.pexels.com/photos/3186654/pexels-photo-3186654.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+    {
+        id:7,
+        name:'American Classic',
+        price:'42',
+        desc:'on it tublr kickstarter thundercats migas everyday carry squid palo santo leggings,food truck truffaut.',
+        category:'dinner',
+        img:'https://images.pexels.com/photos/262959/pexels-photo-262959.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+    {
+        id:8,
+        name:'Quarantine Buddy',
+        price:'36',
+        desc:'skatboard fam synth authentic seciotics,live-edge lyft  af,edison bulb yuccie crucifix microdosing.',
+        category:'dinner',
+        img:'https://images.pexels.com/photos/1199960/pexels-photo-1199960.jpeg?auto=compress&cs=tinysrgb&w=300',
+    },
+]
+export default menuData;
